@@ -1,8 +1,13 @@
-WIP
-
 You can import your YouTube history associated to your account.
 
-To do that you first need to export your history:
+Doing this will only import `opened time` as we can't determine the `watched time`.
+Also the import process will only import data for the days where no data was recorded by the extension.
+This is to avoid counting the same videos twice as the extension doesn't save the IDs of the videos watched.
+
+If you really want to import all the YouTube history, including the days where the extension have data, please `reset your settings` from the options page.
+
+
+### Procedure
 
 1. Open [this page](https://takeout.google.com/settings/takeout?pli=1).
 2. Click `Deselect all`.
