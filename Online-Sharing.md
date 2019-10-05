@@ -7,4 +7,4 @@ The values sent are:
 * Watched time
 * Browser name (Firefox or Chrome)
 
-These are used to display watched time, opened time, video count on [this website](https://yttracker.mrcraftcod.fr/).
+These are used to display `watched time`, `opened time`, `video count` on [this website](https://yttracker.mrcraftcod.fr/).
