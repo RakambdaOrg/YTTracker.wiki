@@ -1,6 +1,6 @@
 You can import your YouTube history associated to your account.
 
-Doing this will only import the `opened count` as we can't determine the `watched time` (the `opened time` would make too many requests to the YouTube API).
+Doing this will only import the `opened count`. We can't determine the `watched time` as it is not given and the `opened time` would make too many requests to the YouTube API.
 Also the import process will only import data for the days where no data was recorded by the extension.
 This is to avoid counting the same videos twice as the extension doesn't save the IDs of the videos watched.
 
